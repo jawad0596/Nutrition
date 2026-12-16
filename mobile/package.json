@@ -1,0 +1,23 @@
+{
+  "name": "flashfusions-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FlashFusions Android app (Capacitor shell for flashfusions.us)",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "sync": "cap sync android",
+    "open": "cap open android",
+    "assets": "capacitor-assets generate --android --iconBackgroundColor '#C97F1E' --iconBackgroundColorDark '#C97F1E' --splashBackgroundColor '#C97F1E' --splashBackgroundColorDark '#C97F1E'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/splash-screen": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.0"
+  }
+}
